@@ -1,0 +1,9 @@
+{
+	"BuildId": "33043543",
+	"Modules": 
+	{
+		"EngineWire": "UnrealEditor-EngineWire.dll",
+		"EngineWireFab": "UnrealEditor-EngineWireFab.dll",
+		"EngineWireValidation": "UnrealEditor-EngineWireValidation.dll"
+	}
+}

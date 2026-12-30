@@ -1,0 +1,55 @@
+{
+    "FileVersion":  3,
+    "EngineAssociation":  "5.4",
+    "Category":  "",
+    "Description":  "",
+    "Plugins":  [
+                    {
+                        "Name":  "ModelingToolsEditorMode",
+                        "Enabled":  true,
+                        "TargetAllowList":  [
+                                                "Editor"
+                                            ]
+                    },
+                    {
+                        "Name":  "EngineWire",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "StateTree",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "GameplayAbilities",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "SmartObjects",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "PropertyBindingUtils",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "StructUtils",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "MovieRenderPipeline",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "MoviePipelineMaskRenderPass",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "Takes",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "Metasound",
+                        "Enabled":  true
+                    }
+                ]
+}
